@@ -1,6 +1,7 @@
 msgid ""
 msgstr ""
 "Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
 msgctxt "#30000"
 msgid "Translate subtitle file"
@@ -53,3 +54,11 @@ msgstr "Ingesloten ondertitels worden geëxtraheerd..."
 msgctxt "#30012"
 msgid "Failed to extract subtitles"
 msgstr "Extractie van ondertitels mislukt"
+
+msgctxt "#30013"
+msgid "Downloading from SMB"
+msgstr "Downloaden via SMB"
+
+msgctxt "#30014"
+msgid "Uploading to SMB"
+msgstr "Uploaden via SMB"

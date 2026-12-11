@@ -1,6 +1,7 @@
 msgid ""
 msgstr ""
 "Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
 msgctxt "#30000"
 msgid "Translate subtitle file"
@@ -53,3 +54,11 @@ msgstr "Extracting embedded subtitles..."
 msgctxt "#30012"
 msgid "Failed to extract subtitles"
 msgstr "Failed to extract subtitles"
+
+msgctxt "#30013"
+msgid "Downloading from SMB"
+msgstr "Downloading from SMB"
+
+msgctxt "#30014"
+msgid "Uploading to SMB"
+msgstr "Uploading to SMB"
